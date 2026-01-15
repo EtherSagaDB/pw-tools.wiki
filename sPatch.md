@@ -1,4 +1,4 @@
-# sPatcher - Perfect World Client Autopatcher {#spatcher___perfect_world_client_autopatcher}
+# sPatcher - Perfect World Client Autopatcher
 
 This patcher is an alternative to the default perfect world patcher. It
 offers easy client patching by connecting to a patch server, check for
