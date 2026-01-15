@@ -1,26 +1,26 @@
 Welcome to the pw-tools wiki!
 
-[sPATCH](/sPATCH)
+[sPATCH](./sPATCH)
 
-[sMAPtool](/sMAPtool)
+[sMAPtool](./sMAPtool)
 
-[sNPCedit](/sNPCedit)
+[sNPCedit](./sNPCedit)
 
-[pwAdmin](/pwAdmin)
+[pwAdmin](./pwAdmin)
 
-[sCLOTHfix](/sCLOTHfix)
+[sCLOTHfix](./sCLOTHfix)
 
-[sPCK](/sPCK)
+[sPCK](./sPCK)
 
-[sGSHOPedit](/sGSHOPedit)
+[sGSHOPedit](./sGSHOPedit)
 
-[sTASKedit](/sTASKedit)
+[sTASKedit](./sTASKedit)
 
-[sAIview](/sAIview)
+[sAIview](../sAIview)
 
-[sELedit](/sELedit)
+[sELedit](./sELedit)
 
-[sMODfix](/sMODfix)
+[sMODfix](./sMODfix)
 
-[sACTedit](/sACTedit)
+[sACTedit](./sACTedit)
 
