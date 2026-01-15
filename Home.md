@@ -16,7 +16,7 @@ Welcome to the pw-tools wiki!
 
 [sTASKedit](./sTASKedit)
 
-[sAIview](../sAIview)
+[sAIview](./sAIview)
 
 [sELedit](./sELedit)
 
