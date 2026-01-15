@@ -14,7 +14,6 @@ The patcher directory must be placed in the same directory as the game
 client\'s element folder (delete or rename the original patcher
 directory!).
 
-<http://pw-tools.googlecode.com/svn/wiki/spatch_install.jpg>
 ![](.github/wiki/sPatch/spatch_install.jpg)
 
 After placing patcher to the correct location its time to explain the
