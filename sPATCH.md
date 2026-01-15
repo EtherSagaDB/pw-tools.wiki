@@ -1,20 +1,20 @@
-# sPatcher - Perfect World Client Autopatcher
+# sPatcher - Perfect World Client Autopatcher 
 
 This patcher is an alternative to the default perfect world patcher. It
 offers easy client patching by connecting to a patch server, check for
 new patches, downloading and installing these new patches.
 
-![minimal mode](.github/wiki/sPatch/spatch_00.jpg)
+![minimal mode](.github/wiki/sPATCH/spatch_00.jpg)
 
-![full mode](.github/wiki/sPatch/spatch_01.jpg)
+![full mode](.github/wiki/sPATCH/spatch_01.jpg)
 
-# Install & Configure Patcher: {#install_configure_patcher}
+# Install & Configure Patcher
 
 The patcher directory must be placed in the same directory as the game
 client\'s element folder (delete or rename the original patcher
 directory!).
 
-![](.github/wiki/sPatch/spatch_install.jpg)
+![](.github/wiki/sPATCH/spatch_install.jpg)
 
 After placing patcher to the correct location its time to explain the
 included files.
@@ -84,10 +84,10 @@ the `elements` directory. Place the files you want to add/replace
 inside this folder.
 
 ### Patch Data Files 1
-![](.github/wiki/sPatch/spatch_data_00.gif)
+![](.github/wiki/sPATCH/spatch_data_00.gif)
 
 ### Patch Data Files 2
-![](.github/wiki/sPatch/spatch_data_01.gif)
+![](.github/wiki/sPATCH/spatch_data_01.gif)
 
 At least create a xup patch by dragging the `ec_patch` folder onto
 `patcher.exe`. The new `*.xup` patch is created in the same
@@ -102,10 +102,10 @@ a new `ec_patch_0-0.xup` file was created besides your patch root
 directory.
 
 ### Inside `ec_patch_0-0.xup` File 1
-![](.github/wiki/sPatch/spatch_data_02.gif)
+![](.github/wiki/sPATCH/spatch_data_02.gif)
 
 ### Inside `ec_patch_0-0.xup` File 2
-![](.github/wiki/sPatch/spatch_data_03.gif)
+![](.github/wiki/sPATCH/spatch_data_03.gif)
 
 Now rename this patch file to match your version and upload the
 `ec_patch_*.xup` to your patch-server and add the created patch
